@@ -7,7 +7,7 @@ permalink: /apps/pressvibe/privacidade/
 
 # Política de Privacidade
 
-Última atualização: 25 de novembro de 2026
+Última atualização: 29 de novembro de 2026
 
 Esta política explica quais dados o app PressVibe usa e como eles são tratados. O PressVibe é um app Android para pedir ajuda com rapidez. Você pressiona um botão e o app envia notificações push pelos serviços que você mesmo configura.
 
@@ -90,7 +90,7 @@ Como o desenvolvedor não guarda dados seus, não há dados para acessar, corrig
 
 ## 13. Segurança
 
-As credenciais ficam cifradas no aparelho, com chave no Android Keystore. Os campos de credencial aparecem mascarados na tela. Todas as chamadas usam HTTPS. O histórico de envios não guarda credenciais.
+As credenciais ficam cifradas no aparelho, com chave no Android Keystore. Os campos de credencial aparecem mascarados na tela. As chamadas usam HTTPS, exceto no webhook customizado quando você confirma o uso de HTTP. O histórico de envios não guarda credenciais.
 
 ## 14. Mudanças nesta política
 
